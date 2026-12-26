@@ -1,0 +1,25 @@
+/* Zekaya.fr — valeurs de l'identité visuelle (source : specifications-ux-ui-v1.md §3 à §5) */
+:root {
+  --creme: #FAF6F0;
+  --creme-fonce: #F1EADF;
+  --blanc: #FFFFFF;
+  --brun: #40352E;          /* titres, texte, bouton sombre */
+  --brun-2: #5E4F45;        /* texte secondaire */
+  --sauge: #8FAF94;         /* pastilles, bandeau final — jamais en texte */
+  --sauge-clair: #E6EEE5;
+  --vert: #3F6249;          /* pictogrammes, coches */
+  --vert-texte: #4A5C4C;    /* texte sur sauge clair */
+  --terracotta: #A8470C;    /* liens, focus */
+  --terracotta-survol: #7F3508;
+  --bordure-carte: #EEE5D8;
+  --cadre-fond: #EFE8DC;
+  --cadre-bord: #A8967F;
+
+  --police: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --largeur: 1180px;
+  --marge: 32px;
+  --section: 88px;
+}
+@media (max-width: 767px) {
+  :root { --marge: 20px; --section: 56px; }
+}
